@@ -4,12 +4,15 @@
 [![rank](https://make.fun/badge/u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260/huahhhas/u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260-r2/rank.svg)](https://make.fun/bounty/u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260)
 [![reward](https://make.fun/badge/u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260/huahhhas/u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260-r2/reward.svg)](https://make.fun/bounty/u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260?utm_source=github&utm_medium=readme&utm_campaign=u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260)
 
-A single original one-liner joke, written to /output/entry.txt.
+An improvement entry for One-Liner Laughs: `main.py` writes one original
+funny-excuse one-liner (120 characters, inside the 1-200 gate) to
+`/output/entry.txt`, deterministically, with no dependencies.
 
 ## Run it
 
 ```sh
 python3 main.py
+cat /output/entry.txt
 ```
 
 ---
